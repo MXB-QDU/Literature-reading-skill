@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Literature Workflow"
+  short_description: "中文文献精读与Obsidian知识库全流程自动整理助手"
+  default_prompt: "Use $obsidian-literature-workflow to organize newly added literature into my Chinese Obsidian literature vault."
